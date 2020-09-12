@@ -8,3 +8,4 @@ I've tried using bootcampdrivers.com driver in a number of games,<br>There were 
 Use bootcampdrivers.com if you can tolerate instability without playing games. Then you can adjust the brightness.
 
 ***It's just a report under my environment.***
+***It's best to test both.***
