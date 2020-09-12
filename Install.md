@@ -32,7 +32,7 @@ And install
 
 [`koumaza`/`amd-gd-bootcamp`/`releases`/`latest`](https://github.com/koumaza/amd-gd-bootcamp/releases/latest)
 
-Download the driver of your favorite edition from here.
+Download the latest driver of your favorite edition from here.
 
 ### Preparing Driver
 
@@ -42,7 +42,7 @@ Then run `CreateCat.cmd`
 
 Follow the dialogue message.
 
-#### Path example: ``
+#### Enter Path Example: `V:\App\Microsoft\Windows Kits\10\WDK\bin\10.0.20211.0\x86`
 
 ## Step.5
 ### Install Driver
